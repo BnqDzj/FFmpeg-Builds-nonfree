@@ -302,7 +302,7 @@ jobs:
       fail-fast: false
       matrix:
         runner: [ubuntu-latest]
-        target: [win32,win64,linux32,linux64,linuxarm64]
+        target: [win32,win64,linux64,linuxarm64]
         variant: [nonfree,nonfree-shared]
         include:
           - runner: ${{ vars.LARGE_RUNNER || 'ubuntu-latest' }}
